@@ -1,0 +1,28 @@
+{
+  "name": "remote-server-executor",
+  "version": "1.0.0",
+  "description": "远程服务器代码执行器 - 通过SSH连接到远程服务器执行Python、R、Shell代码",
+  "author": "zhy",
+  "main": "remote-server-executor.py",
+  "dependencies": [
+    "paramiko"
+  ],
+  "python_version": ">=3.7",
+  "category": "development",
+  "tags": ["ssh", "remote", "server", "execution", "python", "r"],
+  "config": {
+    "server": {
+      "hostname": "10.71.223.11",
+      "port": 2222,
+      "username": "zhy"
+    },
+    "features": [
+      "ssh_connection",
+      "python_execution",
+      "r_execution",
+      "shell_execution",
+      "file_transfer",
+      "conda_management"
+    ]
+  }
+}
